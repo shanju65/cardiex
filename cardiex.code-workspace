@@ -1,0 +1,44 @@
+{
+  "folders": [
+    {
+      "name": "🔧 BACKEND",
+      "path": "cardiex-backend"
+    },
+    {
+      "name": "⚛️ FRONTEND",
+      "path": "cardiex-frontend"
+    },
+    {
+      "name": "📁 OTHERS",
+      "path": "shanju-portfolio"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:🔧 BACKEND}/venv/Scripts/python.exe",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "editor.formatOnSave": true,
+    "[python]": {
+      "editor.defaultFormatter": "ms-python.python",
+      "editor.formatOnSave": true
+    },
+    "[typescript]": {
+      "editor.defaultFormatter": "vscode.typescript-language-features",
+      "editor.formatOnSave": true
+    },
+    "[javascript]": {
+      "editor.defaultFormatter": "vscode.typescript-language-features",
+      "editor.formatOnSave": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.vscode-pylance",
+      "dbaeumer.vscode-eslint",
+      "esbenp.prettier-vscode",
+      "bradlc.vscode-tailwindcss",
+      "alexkrechik.cucumberautocomplete"
+    ]
+  }
+}

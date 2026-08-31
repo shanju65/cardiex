@@ -1,0 +1,46 @@
+{
+  "register_user": {
+    "url": "/auth/register",
+    "method": "POST",
+    "body": {
+      "email": "test@example.com",
+      "password": "securepassword123"
+    }
+  },
+  "login_user": {
+    "url": "/auth/login",
+    "method": "POST",
+    "body": {
+      "username": "test@example.com",
+      "password": "securepassword123"
+    }
+  },
+  "create_health_profile": {
+    "url": "/health-profile/",
+    "method": "POST",
+    "headers": {
+      "Authorization": "Bearer <YOUR_ACCESS_TOKEN>"
+    },
+    "body": {
+      "age": 55,
+      "gender": "Male",
+      "height": 175.0,
+      "weight": 85.0,
+      "systolic_bp": 145,
+      "diastolic_bp": 90,
+      "cholesterol": 250,
+      "smoker": true,
+      "diabetes": true,
+      "family_history": true,
+      "physical_activity_level": "low"
+    }
+  },
+  "calculate_risk": {
+    "url": "/risk/calculate-risk",
+    "method": "POST",
+    "headers": {
+      "Authorization": "Bearer <YOUR_ACCESS_TOKEN>"
+    },
+    "body": {}
+  }
+}

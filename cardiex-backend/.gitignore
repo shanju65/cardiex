@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments and Secrets
+.env
+.venv
+env/
+venv/
+ENV/
+
+# SQLite Databases
+*.db
+*.sqlite3
+
+# Large zip archives
+*.zip
+
+# Chroma DB / Vector stores
+chroma_db/
+
+# Log files
+*.log
+error.txt
+error_log.txt
+temp_log.txt
+trace.txt
